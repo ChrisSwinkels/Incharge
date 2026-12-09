@@ -1,3 +1,4 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <!DOCTYPE html>
 <html lang="nl">
 <head>
@@ -754,6 +755,23 @@ button.btn{font-family:var(--body)}
   .vpin .wrap{gap:1.5rem}
 }
 @media (prefers-reduced-motion:reduce){.story .fx{opacity:1}}
+
+.vmeta{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;margin:1.5rem 0 clamp(2rem,4vw,3rem);padding:0}
+.vmeta li{padding:.45rem .9rem;border:1px solid var(--rule);border-radius:99px;font-size:.95rem;font-weight:500}
+.vgrid{grid-template-columns:repeat(auto-fill,minmax(min(100%,26rem),1fr))}
+.vcard{padding:1.75rem;border:1px solid var(--rule);border-radius:4px;transition:border-color .25s,transform .3s}
+.vcard:hover{border-color:var(--fg);transform:translateY(-2px)}
+.vcard h3{font-size:clamp(1.8rem,3vw,2.4rem)}
+.art-body h3.vh{margin:1.75rem 0 .25rem;font-size:1.3rem}
+.art-body h3.vh:first-child{margin-top:0}
+.vvals,.vsteps{list-style:none;margin:1.25rem 0 1.5rem;padding:0}
+.vvals li,.vsteps li{padding:1.1rem 0;border-top:1px solid var(--rule)}
+.vvals li:last-child,.vsteps li:last-child{border-bottom:1px solid var(--rule)}
+.vvals h3,.vsteps h3{margin:0 0 .35rem;font-size:1.4rem}
+.vvals p,.vsteps p{margin:0;font-size:1.05rem}
+.vsteps li{display:grid;grid-template-columns:2.5rem minmax(0,1fr);gap:1rem}
+.vn{font-family:var(--display);font-weight:600;font-size:1.6rem;color:var(--amber);line-height:1.2}
+.art-body a{color:inherit;text-underline-offset:3px}
 </style>
 </head>
 <body>
@@ -782,7 +800,8 @@ button.btn{font-family:var(--body)}
       <li class="m-projecten" style="--i:2"><a class="mt" href="#projecten">Projecten</a></li>
       <li class="grp m-over" style="--i:3"><span class="gl">Over ons</span><ul>
         <li><a class="sl" href="#ons-verhaal"><span class="st">Ons verhaal</span><small>Waarom we er zijn</small></a></li>
-        <li><a class="sl" href="#onze-mensen"><span class="st">Onze mensen</span><small>De mensen achter InCharge</small></a></li></ul></li>
+        <li><a class="sl" href="#onze-mensen"><span class="st">Onze mensen</span><small>De mensen achter InCharge</small></a></li>
+        <li><a class="sl" href="#vacatures"><span class="st">Vacatures</span><small>Werken bij InCharge</small></a></li></ul></li>
       <li class="m-contact" style="--i:4"><a class="mt" href="#contact">Contact</a></li>
     </ul>
   </nav>
@@ -1287,6 +1306,63 @@ button.btn{font-family:var(--body)}
  <a class="start" href="#uitvoering"><h3 class="d">Uitvoering</h3><p>Iemand die de regie neemt en projecten tot resultaat brengt.</p></a>
  </div></div></section>
 </div>
+<div class="page" data-page="vacatures" data-title="Vacatures – InCharge">
+<section class="hero hero-bg s-ink">
+  <figure class="hbg ph real" data-par style="margin:0" aria-hidden="true"><div class="ph-in"><img data-img="oprichting" alt="Drie collega’s aan tafel" style="--op:50% 40%" loading="lazy"></div></figure><div class="hscrim" aria-hidden="true"></div>
+  <div class="wrap"><div class="grid">
+      <div class="copy"><p class="eyebrow">Werken bij InCharge</p><h1 class="d"><span class="ln"><span>Vacatures</span></span></h1>
+        <div class="sub"><p class="lead">Help je mee om circulair werken uitvoerbaar te maken voor de publieke sector? Kijk welke functie bij je past.</p><div class="cta"><a class="btn btn-amber" href="mailto:Hallo@in-charge.nl?subject=Open%20sollicitatie">Open sollicitatie</a></div></div>
+      </div>
+  </div></div>
+</section>
+<section class="sec s-paper"><div class="wrap"><div class="head"><p class="eyebrow">Open functies</p><h2 class="d">Nu bij InCharge</h2></div><div class="pgrid vgrid"><a class="pcard2 vcard" href="#vacature-junior-circulair-consultant"><div class="pbody"><p class="pmeta">Utrecht · 40 uur per week · € 3.300,- · Start in overleg</p><h3 class="d">Junior Circulair Consultant</h3><p class="ptag">Je werkt vanaf de eerste week mee aan echte opdrachten, samen met ervaren collega’s.</p><span class="plink">Lees meer</span></div></a><a class="pcard2 vcard" href="#vacature-medior-circulair-consultant"><div class="pbody"><p class="pmeta">Utrecht · 40 uur per week · € 4.000,- · Start in overleg</p><h3 class="d">Medior Circulair Consultant</h3><p class="ptag">Je draait zelfstandig opdrachten en bouwt mee aan nieuwe opdrachten en je eigen netwerk.</p><span class="plink">Lees meer</span></div></a></div></div></section>
+</div>
+<div class="page" data-page="vacature-junior-circulair-consultant" data-title="Junior Circulair Consultant – InCharge">
+<section class="hero hero-bg s-ink hero-proj">
+  <figure class="hbg ph real" data-par style="margin:0" aria-hidden="true"><div class="ph-in"><img data-img="board" alt="" style="--op:50% 50%" loading="lazy"></div></figure><div class="hscrim" aria-hidden="true"></div>
+  <div class="wrap"><div class="grid">
+      <div class="copy"><p class="eyebrow">Vacature · Utrecht</p><h1 class="d"><span class="ln"><span>Junior Circulair Consultant</span></span></h1>
+        <div class="sub"><p class="lead">InCharge helpt gemeenten en andere overheden om circulaire ambities om te zetten in beleid, afspraken en projecten die werken. We zoeken een junior consultant die daar vanaf de eerste week aan meewerkt en snel zelf verantwoordelijkheid wil dragen.</p><div class="cta"><a class="btn btn-amber" href="mailto:Hallo@in-charge.nl?subject=Sollicitatie%20Junior%20Circulair%20Consultant">Solliciteer direct</a><a class="btn btn-line" href="#vacatures">Alle vacatures</a></div></div>
+      </div>
+  </div></div>
+</section>
+<section class="art s-paper"><div class="wrap">
+  <a class="back" href="#vacatures">Alle vacatures</a>
+  <ul class="vmeta"><li>Utrecht</li><li>40 uur per week</li><li>€ 3.300,-</li><li>Start in overleg</li></ul>
+  <div class="art-secs">
+  <section class="art-sec rv"><h2 class="d">Over InCharge</h2><div class="art-body"><p>Veel overheden hebben stevige circulaire ambities, maar het ontbreekt aan handen en kennis om die uit te voeren. Daar komen wij in beeld.</p><p>Ons werk bestaat uit drie onderdelen:</p><ul><li><strong>Inzicht:</strong> we brengen in kaart waar een gemeente staat, met een nulmeting en een ketenverkenning.</li><li><strong>Daadkracht:</strong> we leggen ambities vast in beleid, afspraken en eisen die werken.</li><li><strong>Uitvoering:</strong> we nemen de regie tot er resultaat staat.</li></ul><p>Benieuwd waar we aan werken? Op <a href="https://www.in-charge.nl" target="_blank" rel="noopener">in-charge.nl</a> lees je meer over onze projecten.</p></div></section>
+  <section class="art-sec rv"><h2 class="d">De functie</h2><div class="art-body"><p>Als junior consultant werk je mee aan alle drie de onderdelen. Je doet bijvoorbeeld de analyses voor een nulmeting, werkt circulaire eisen uit voor een omgevingsplan of ondersteunt een collega die een project leidt. Je werkt veel samen met ervaren collega’s. Eigen taken en verantwoordelijkheid krijg je zodra dat kan.</p><p>We verwachten ook dat je meedenkt: zie je bij een opdrachtgever een vraag waar wij bij kunnen helpen, dan horen we dat graag.</p></div></section>
+  <section class="art-sec rv"><h2 class="d">Onze values</h2><div class="art-body"><p>We werken vanuit vier values. Hieronder staat per value wat we ermee bedoelen en wat we daarin van een junior verwachten.</p><ol class="vvals"><li><h3 class="d">Brutally honest</h3><p>We zijn goud eerlijk. Richting de wereld, de klant en elkaar. Je zegt wat je vindt, ook als je nog maar net binnen bent. En je kunt goed omgaan met eerlijke feedback op je eigen werk.</p></li><li><h3 class="d">Impact driven</h3><p>We zijn gedreven om impact te maken en intrinsiek gemotiveerd om de wereld beter achter te laten. Je kiest voor dit werk omdat je wilt bijdragen aan een circulaire economie, en je wilt zien dat je werk in de praktijk iets oplevert.</p></li><li><h3 class="d">Entrepreneurial spirit</h3><p>We denken in oplossingen, zien kansen en dromen groot. Je wacht niet tot iemand je vertelt wat je moet doen. Je pakt dingen op, houdt zelf overzicht en komt met ideeën.</p></li><li><h3 class="d">Inspiring energy</h3><p>We stralen van frisse energie en inspireren anderen om ook het verschil te maken. Je zin in het werk is aanstekelijk, in het team en bij opdrachtgevers.</p></li></ol></div></section>
+  <section class="art-sec rv"><h2 class="d">Wie zoeken we en wat bieden we?</h2><div class="art-body"><h3 class="d vh">Dit neem je mee</h3><ul><li>Een afgeronde bachelor of master in Bedrijfskunde, Innovatie, Milieukunde, Circulaire Economie of een vergelijkbare richting.</li><li>0 tot 2 jaar werkervaring, bijvoorbeeld een eerste baan, traineeship of relevante stage.</li><li>Aantoonbare interesse in circulariteit, bijvoorbeeld via je afstudeeronderzoek, stage of nevenactiviteiten.</li><li>Affiniteit met de publieke sector. Ervaring bij een gemeente is mooi meegenomen.</li></ul><h3 class="d vh">Dit krijg je van ons</h3><ul><li>3.300,- bruto per maand bij 40 uur.</li><li>25 vakantiedagen.</li><li>Veel ruimte om te leren, met collega’s die je op weg helpen.</li></ul></div></section>
+  <section class="art-sec rv"><h2 class="d">Solliciteren</h2><div class="art-body"><p>Stuur je cv en motivatie naar <a href="mailto:Hallo@in-charge.nl?subject=Sollicitatie%20Junior%20Circulair%20Consultant">Hallo@in-charge.nl</a>. Daarna:</p><ol class="vsteps"><li><span class="vn">1</span><div><h3 class="d">Kennismaking</h3><p>We praten over je motivatie, je ervaring en onze values. Neem per value een voorbeeld mee uit je eigen ervaring.</p></div></li><li><span class="vn">2</span><div><h3 class="d">Casus</h3><p>Je gaat aan de slag met een casus uit onze praktijk.</p></div></li><li><span class="vn">3</span><div><h3 class="d">Laatste gesprek</h3><p>We bespreken de rol, je ontwikkeling en de arbeidsvoorwaarden.</p></div></li></ol><p>Vragen over de functie? Neem contact op met <a href="mailto:Ruben.vanrozendaal@in-charge.nl">Ruben.vanrozendaal@in-charge.nl</a>.</p></div></section>
+  </div>
+</div></section>
+<section class="sec s-ink"><div class="wrap"><div class="head"><p class="eyebrow">Vragen over de functie?</p><h2 class="d">Spreek Ruben</h2></div><div class="ccards"><article class="ccard"><div class="cph"><img data-img="ruben" alt="Portret van Ruben"></div><div class="cbody"><h3 class="d">Ruben</h3><p class="role">Managing Consultant</p><p>Aanspreekpunt voor vragen over deze vacature.</p><a class="btn btn-line" href="mailto:Ruben.vanrozendaal@in-charge.nl?subject=Vraag%20over%20vacature%3A%20Junior%20Circulair%20Consultant">Stuur een mail</a></div></article></div></div></section>
+<section class="pnext s-paper"><div class="wrap"><p class="eyebrow">Andere vacature</p><a class="pnext-link" href="#vacature-medior-circulair-consultant"><span class="pt">Medior Circulair Consultant</span><small>Utrecht · 40 uur per week · € 4.000,-</small></a><p class="pall"><a class="btn btn-line" href="#vacatures">Alle vacatures</a></p></div></section>
+</div>
+<div class="page" data-page="vacature-medior-circulair-consultant" data-title="Medior Circulair Consultant – InCharge">
+<section class="hero hero-bg s-ink hero-proj">
+  <figure class="hbg ph real" data-par style="margin:0" aria-hidden="true"><div class="ph-in"><img data-img="board" alt="" style="--op:50% 50%" loading="lazy"></div></figure><div class="hscrim" aria-hidden="true"></div>
+  <div class="wrap"><div class="grid">
+      <div class="copy"><p class="eyebrow">Vacature · Utrecht</p><h1 class="d"><span class="ln"><span>Medior Circulair Consultant</span></span></h1>
+        <div class="sub"><p class="lead">InCharge helpt gemeenten en andere overheden om circulaire ambities om te zetten in beleid, afspraken en projecten die werken. We zoeken een medior consultant die zelfstandig opdrachten draait en ook zorgt voor nieuwe opdrachten.</p><div class="cta"><a class="btn btn-amber" href="mailto:Hallo@in-charge.nl?subject=Sollicitatie%20Medior%20Circulair%20Consultant">Solliciteer direct</a><a class="btn btn-line" href="#vacatures">Alle vacatures</a></div></div>
+      </div>
+  </div></div>
+</section>
+<section class="art s-paper"><div class="wrap">
+  <a class="back" href="#vacatures">Alle vacatures</a>
+  <ul class="vmeta"><li>Utrecht</li><li>40 uur per week</li><li>€ 4.000,-</li><li>Start in overleg</li></ul>
+  <div class="art-secs">
+  <section class="art-sec rv"><h2 class="d">Over InCharge</h2><div class="art-body"><p>Veel overheden hebben stevige circulaire ambities, maar het ontbreekt aan handen en kennis om die uit te voeren. Daar komen wij in beeld.</p><p>Ons werk bestaat uit drie onderdelen:</p><ul><li><strong>Inzicht:</strong> we brengen in kaart waar een gemeente staat, met een nulmeting en een ketenverkenning.</li><li><strong>Daadkracht:</strong> we leggen ambities vast in beleid, afspraken en eisen die werken.</li><li><strong>Uitvoering:</strong> we nemen de regie tot er resultaat staat.</li></ul><p>Benieuwd waar we aan werken? Op <a href="https://www.in-charge.nl" target="_blank" rel="noopener">in-charge.nl</a> lees je meer over onze projecten.</p></div></section>
+  <section class="art-sec rv"><h2 class="d">De functie</h2><div class="art-body"><p>Als medior consultant werk je zelfstandig aan opdrachten bij gemeenten en andere overheden, in alle drie de onderdelen. Je bent het aanspreekpunt voor de opdrachtgever en zorgt dat het werk goed en op tijd wordt opgeleverd.</p><p>Daarnaast ben je verantwoordelijk voor new business. Je bouwt een netwerk op binnen gemeenten en de (semi-)publieke sector, houdt bij wat er speelt, gaat in gesprek met potentiële opdrachtgevers en schrijft voorstellen en offertes. Dat is een vast onderdeel van de functie.</p></div></section>
+  <section class="art-sec rv"><h2 class="d">Onze values</h2><div class="art-body"><p>We werken vanuit vier values. Hieronder staat per value wat we ermee bedoelen en wat we daarin van een medior verwachten.</p><ol class="vvals"><li><h3 class="d">Brutally honest</h3><p>We zijn goud eerlijk. Richting de wereld, de klant en elkaar. Je zegt het tegen een opdrachtgever als iets niet gaat werken, ook als dat lastig is. In een offerte beloof je niet meer dan we kunnen waarmaken.</p></li><li><h3 class="d">Impact driven</h3><p>We zijn gedreven om impact te maken en intrinsiek gemotiveerd om de wereld beter achter te laten. Je wilt dat er na een opdracht iets veranderd is. Je stuurt op resultaat en houdt dat in de gaten tot het project klaar is.</p></li><li><h3 class="d">Entrepreneurial spirit</h3><p>We denken in oplossingen, zien kansen en dromen groot. Je ziet kansen voor nieuwe opdrachten en pakt die op. De groei van InCharge voel je ook als jouw verantwoordelijkheid.</p></li><li><h3 class="d">Inspiring energy</h3><p>We stralen van frisse energie en inspireren anderen om ook het verschil te maken. Je weet mensen mee te krijgen, bij opdrachtgevers en in het team. Junioren kunnen veel van je leren.</p></li></ol></div></section>
+  <section class="art-sec rv"><h2 class="d">Wie zoeken we en wat bieden we?</h2><div class="art-body"><h3 class="d vh">Dit neem je mee</h3><ul><li>Een afgeronde bachelor in Bedrijfskunde, Innovatie, Milieukunde, Circulaire Economie of een vergelijkbare richting.</li><li>2 tot 5 jaar ervaring als consultant of projectmanager, bij voorkeur op het gebied van circulariteit, duurzaamheid of innovatie.</li><li>Minimaal twee jaar werkervaring bij een publieke organisatie.</li><li>Ervaring met circulariteit in projecten, werkzaamheden of beleidsontwikkeling.</li><li>Ervaring met acquisitie of het opbouwen van een netwerk is een sterke pré.</li></ul><h3 class="d vh">Dit krijg je van ons</h3><ul><li>4.000,- bruto per maand bij 40 uur.</li><li>25 vakantiedagen.</li><li>Ruimte om je eigen netwerk en opdrachten op te bouwen.</li></ul></div></section>
+  <section class="art-sec rv"><h2 class="d">Solliciteren</h2><div class="art-body"><p>Stuur je cv en motivatie naar <a href="mailto:Hallo@in-charge.nl?subject=Sollicitatie%20Medior%20Circulair%20Consultant">Hallo@in-charge.nl</a>. Daarna:</p><ol class="vsteps"><li><span class="vn">1</span><div><h3 class="d">Kennismaking</h3><p>We praten over je motivatie, je ervaring en onze values. Neem per value een voorbeeld mee uit je eigen ervaring.</p></div></li><li><span class="vn">2</span><div><h3 class="d">Casus</h3><p>Je gaat aan de slag met een casus uit onze praktijk.</p></div></li><li><span class="vn">3</span><div><h3 class="d">Laatste gesprek</h3><p>We bespreken de rol, je commerciële bijdrage, je ontwikkeling en de arbeidsvoorwaarden.</p></div></li></ol><p>Vragen over de functie? Neem contact op met <a href="mailto:Ruben.vanrozendaal@in-charge.nl">Ruben.vanrozendaal@in-charge.nl</a>.</p></div></section>
+  </div>
+</div></section>
+<section class="sec s-ink"><div class="wrap"><div class="head"><p class="eyebrow">Vragen over de functie?</p><h2 class="d">Spreek Ruben</h2></div><div class="ccards"><article class="ccard"><div class="cph"><img data-img="ruben" alt="Portret van Ruben"></div><div class="cbody"><h3 class="d">Ruben</h3><p class="role">Managing Consultant</p><p>Aanspreekpunt voor vragen over deze vacature.</p><a class="btn btn-line" href="mailto:Ruben.vanrozendaal@in-charge.nl?subject=Vraag%20over%20vacature%3A%20Medior%20Circulair%20Consultant">Stuur een mail</a></div></article></div></div></section>
+<section class="pnext s-paper"><div class="wrap"><p class="eyebrow">Andere vacature</p><a class="pnext-link" href="#vacature-junior-circulair-consultant"><span class="pt">Junior Circulair Consultant</span><small>Utrecht · 40 uur per week · € 3.300,-</small></a><p class="pall"><a class="btn btn-line" href="#vacatures">Alle vacatures</a></p></div></section>
+</div>
 </main>
 <footer class="site-footer s-ink">
   <div class="wrap">
@@ -1295,7 +1371,7 @@ button.btn{font-family:var(--body)}
       <nav aria-label="Footer">
         <div><h4>InCharge</h4><ul><li><a href="#home">Home</a></li><li><a href="#projecten">Projecten</a></li><li><a href="#contact">Contact</a></li></ul></div>
         <div><h4>Diensten</h4><ul><li><a href="#inzicht">Inzicht</a></li><li><a href="#daadkracht">Daadkracht</a></li><li><a href="#uitvoering">Uitvoering</a></li></ul></div>
-        <div><h4>Over ons</h4><ul><li><a href="#ons-verhaal">Ons verhaal</a></li><li><a href="#onze-mensen">Onze mensen</a></li></ul></div>
+        <div><h4>Over ons</h4><ul><li><a href="#ons-verhaal">Ons verhaal</a></li><li><a href="#onze-mensen">Onze mensen</a></li><li><a href="#vacatures">Vacatures</a></li></ul></div>
         <div><h4>Mail ons</h4><ul><li><a href="mailto:hallo@in-charge.nl">hallo@in-charge.nl</a></li></ul></div>
       </nav>
     </div>
@@ -1339,6 +1415,7 @@ button.btn{font-family:var(--body)}
     'daadkracht':'Daadkracht – InCharge',
     'uitvoering':'Uitvoering – InCharge',
     'projecten':'Projecten – InCharge',
+    'vacatures':'Vacatures – InCharge',
     'ons-verhaal':'Ons verhaal – InCharge',
     'onze-mensen':'Onze mensen – InCharge',
     'contact':'Contact – InCharge'
@@ -1473,7 +1550,7 @@ button.btn{font-family:var(--body)}
     if (F.hz){ F.track = F.hz.querySelector('.track'); F.hzp = F.hz.querySelectorAll('.prog div') }
     setPv(name);
     syncVideos(cur);
-    menuLinks.forEach(function(a){ a.setAttribute('aria-current', a.getAttribute('href')==='#'+(name.indexOf('project-')===0 ? 'projecten' : name) ? 'page' : 'false') });
+    menuLinks.forEach(function(a){ a.setAttribute('aria-current', a.getAttribute('href')==='#'+(name.indexOf('project-')===0 ? 'projecten' : name.indexOf('vacature-')===0 ? 'vacatures' : name) ? 'page' : 'false') });
     closeMenu(false);
     update();
   }
@@ -1584,3 +1661,5 @@ button.btn{font-family:var(--body)}
 </script>
 </body>
 </html>
+
+</body></html>
